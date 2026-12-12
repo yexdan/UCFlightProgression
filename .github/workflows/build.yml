@@ -25,7 +25,7 @@ jobs:
           gradle-version: '8.8'
 
       - name: Extract project
-        run: unzip -q UCFlightProgression-v1.0.1.zip -d extracted
+        run: unzip -q UCFlightProgression-v1.0.2.zip -d extracted
       - name: Build mod
         run: gradle -p extracted/UCFlightProgression build --no-daemon --stacktrace
 
